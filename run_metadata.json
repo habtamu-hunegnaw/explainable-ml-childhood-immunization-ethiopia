@@ -1,0 +1,43 @@
+{
+  "selected_model": "CatBoost",
+  "threshold_strategy": "youden",
+  "selected_threshold": 0.5527432533500138,
+  "seed": 42,
+  "cv_folds": 5,
+  "n_bootstrap": 1000,
+  "development_years": [
+    2005,
+    2011,
+    2016
+  ],
+  "test_year": 2025,
+  "n_development": 5384,
+  "n_test": 2277,
+  "features": [
+    "age_months",
+    "maternal_age",
+    "birth_interval",
+    "anc_visits",
+    "child_sex",
+    "birth_order_group",
+    "maternal_education",
+    "wealth_index",
+    "residence",
+    "region_harmonized",
+    "marital_status",
+    "maternal_employment",
+    "place_delivery_harmonized"
+  ],
+  "library_versions": {
+    "python": "3.13.18",
+    "sklearn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6"
+  },
+  "optional_libraries_available": {
+    "XGBoost": true,
+    "LightGBM": true,
+    "CatBoost": true,
+    "SHAP": true
+  }
+}
